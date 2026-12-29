@@ -1,5 +1,6 @@
 # BatterWatch
 
+Wokwi simulation: https://wokwi.com/projects/484623718620176385
 An ESP32 that watches dosa/idli batter ferment overnight. It measures how far the batter has risen and the surrounding temperature and humidity, alerts when ready, and publishes over MQTT. If the network drops, readings are queued and sent later with their original measurement time.
 
 ## Task requirements
